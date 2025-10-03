@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hideout</string>
+    <string name="welcome">Hideout Villas માં આપનું સ્વાગત છે</string>
+    <string name="subtitle">ઉત્તરનાં હ્રદયમાં</string>
+    <string name="description">Hideout Villas માં આપનું સ્વાગત છે, જ્યાં તમને ફિનલૅન્ડના હ્રદયમાં વિલાસ અને અમૂલ્ય અનુભવો મળશે. 5 સ્ટાર અતિથ્યસત્કારનો આનંદ લો અને આ સુંદર નોર્ડિક સ્થળના છુપાયેલા ખજાનાં શોધો.</string>
+    <string name="contact">⌑ અમારો સંપર્ક કરો        ❂ અનુસરો</string>
+    <string name="copyright">© Hideout Villas 2024</string>
+    <string name="btn_language">ભાષા બદલો</string>
+    <string name="change_language">≣</string>
+
+    <!-- Activity Names -->
+    <string name="villa_kaamos">વિલા કામોસ</string>
+    <string name="villa_rukarinne">વિલા રૂકારીન્ને</string>
+    <string name="yllas_lodge">યલ્લાસ આર્કટિક લોજ</string>
+    <string name="villa_uuvana">વિલા ઉવાના</string>
+
+    <string name="aurora_hunting">ઑરોરા લાઇટ જોવા જવું</string>
+    <string name="snowmobile_ride">સ્નોમોબાઈલ સવારી</string>
+    <string name="husky_ride">હસ્કી ટ્રિને સવારી</string>
+    <string name="reindeer_farm">રીન્ડિયર ફાર્મની મુલાકાત</string>
+
+    <!-- Address -->
+    <string name="address">Hideout Villas Ltd\nMeritullinkatu 33, 00170 Helsinki\nસંગઠિત પ્રવાસ વ્યવસ્થાપન પંજીકરણ 1395/23/Mj</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">ભાષા પસંદ કરો</string>
+    <string name="english">અંગ્રેજી</string>
+    <string name="spanish">સ્પેનિશ</string>
+    <string name="french">ફ્રેંચ</string>
+    <string name="language_changed">ભાષા બદલાઈ ગઈ છે</string>
+</resources>

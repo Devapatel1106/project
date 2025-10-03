@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/done">
+
+    <LinearLayout
+        android:layout_width="412dp"
+        android:layout_height="942dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="-9dp"
+        tools:ignore="MissingConstraints">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="395dp"
+            android:layout_marginTop="84dp"
+            android:orientation="vertical"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:layout_editor_absoluteX="1dp">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="308dp"
+                android:layout_height="93dp"
+                android:layout_gravity="center"
+                android:text="HIDEOUT"
+                android:textColor="@color/white"
+                android:textSize="70sp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="87dp"
+                tools:layout_editor_absoluteY="104dp" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="𝒊𝒏 𝒕𝒉𝒆 𝒉𝒆𝒂𝒓𝒕 𝒐𝒇 𝒏𝒐𝒓𝒕𝒉"
+                android:textColor="@color/white"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="76dp"
+                tools:layout_editor_absoluteY="197dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="251dp"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="42dp"
+            tools:layout_editor_absoluteY="602dp">
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="226dp"
+                android:layout_height="67dp"
+                android:layout_gravity="left"
+                android:layout_marginLeft="30sp"
+                android:text="Plan your"
+                android:textColor="@color/white"
+                android:textSize="40sp"
+                tools:layout_editor_absoluteX="49dp"
+                tools:layout_editor_absoluteY="605dp" />
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="283dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_marginLeft="30sp"
+                android:text="Luxurious Vacation "
+                android:textColor="@color/white"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="49dp"
+                tools:layout_editor_absoluteY="663dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="98dp"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="36dp"
+            tools:layout_editor_absoluteY="855dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/bt1"
+                android:layout_width="321dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/button_bg"
+                android:gravity="center_vertical|center_horizontal"
+                android:text=" 𝘌𝘹𝘱𝘭𝘰𝘳𝘦 𝘢𝘭𝘭 ⥤"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="63dp"
+                tools:layout_editor_absoluteY="848dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

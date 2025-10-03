@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hideout</string>
+    <string name="welcome">Bienvenido a Hideout Villas</string>
+    <string name="subtitle">En el corazón del norte</string>
+    <string name="description">Bienvenido a Hideout Villas, su puerta de entrada a villas de lujo exclusivas y experiencias inolvidables en el corazón de Finlandia. Sumérjase en la hospitalidad de 5 estrellas mientras descubre los tesoros ocultos de este encantador destino nórdico.</string>
+    <string name="contact">⌑ CONTÁCTENOS        ❂ SEGUIR</string>
+    <string name="copyright">© Hideout Villas 2024</string>
+    <string name="btn_language">Cambiar idioma</string>
+    <string name="change_language">≣</string>
+    <!-- Activity Names -->
+    <string name="villa_kaamos">Villa Kaamos</string>
+    <string name="villa_rukarinne">Villa Rukarinne</string>
+    <string name="yllas_lodge">Ylläs Arctic Lodge</string>
+    <string name="villa_uuvana">Villa Uuvana</string>
+
+    <string name="aurora_hunting">Caza de auroras boreales</string>
+    <string name="snowmobile_ride">Paseo en motonieve</string>
+    <string name="husky_ride">Paseo en trineo de huskies</string>
+    <string name="reindeer_farm">Visita a una granja de renos</string>
+
+    <!-- Address -->
+    <string name="address">Hideout Villas Ltd\nMeritullinkatu 33, 00170 Helsinki\nREGISTRO DE EMPRESAS DE VIAJES ORGANIZADOS 1395/23/Mj</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Seleccionar idioma</string>
+    <string name="english">Inglés</string>
+    <string name="spanish">Español</string>
+    <string name="french">Francés</string>
+    <string name="language_changed">Idioma cambiado</string>
+</resources>

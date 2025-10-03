@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="b">#34495e</color>
+    <color name="b2">#a9cce3</color>
+    <color name="bn">#d7ccc8</color>
+    <color name="bg">#3e2723</color>
+    <color name="start">#403A3E</color>
+    <color name="end">#BE5869</color>
+    <color name="background">#009688</color>
+    <color name="brown">#d7ccc8</color>
+    <color name="start2">#0F2027</color>
+    <color name="end2">#2C5364</color>
+</resources>

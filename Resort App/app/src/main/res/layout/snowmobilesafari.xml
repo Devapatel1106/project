@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SnowmobileSafari">
+
+    <!-- Horizontal ScrollView for Images -->
+    <HorizontalScrollView
+        android:id="@+id/imageScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/linearLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="300dp">
+
+                <ViewFlipper
+                    android:id="@+id/vf"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:autoStart="true"
+                    android:flipInterval="3000">
+
+
+                    <ImageView
+                        android:layout_width="412dp"
+                        android:layout_height="300dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/cc" />
+
+                    <ImageView
+                        android:layout_width="412dp"
+                        android:layout_height="300dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/c1" />
+
+                    <ImageView
+                        android:layout_width="412dp"
+                        android:layout_height="300dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/c2" />
+
+                    <ImageView
+                        android:layout_width="412dp"
+                        android:layout_height="300dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/c3" />
+
+                </ViewFlipper>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/backButton"
+                    android:layout_width="73dp"
+                    android:layout_height="70dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginStart="0dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginTop="0sp"
+                    android:background="@android:color/transparent"
+                    android:gravity="center"
+                    android:onClick="goBack"
+                    android:text="⇐"
+                    android:textColor="@color/brown"
+                    android:textSize="50sp"/>
+
+            </RelativeLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/t1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Snowmobile Safari"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/imageScrollView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Destination Info -->
+
+    <!-- Rates -->
+
+    <TextView
+        android:id="@+id/t2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Experience more than just an adrenaline-pumping ride – embark on a snowmobile self-drive tour that immerses you in the beauty of this winter wonderland, away from crowded tourist trails!"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t1" />
+
+    <TextView
+        android:id="@+id/t3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Information"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/i1"
+        android:layout_width="30dp"
+        android:layout_height="36dp"
+        android:contentDescription="Clock Icon"
+        android:paddingStart="5dp"
+        android:paddingEnd="8dp"
+        android:src="@drawable/duration"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t3" />
+
+    <!-- Duration -->
+    <TextView
+        android:id="@+id/t4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="      Duration: 3 hours and 30 minutes"
+        android:textSize="14sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/i2"
+        android:layout_width="30dp"
+        android:layout_height="36dp"
+        android:contentDescription="Clock Icon"
+        android:paddingStart="5dp"
+        android:paddingEnd="8dp"
+        android:src="@drawable/booking"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t4" />
+
+    <ImageView
+        android:id="@+id/i3"
+        android:layout_width="30dp"
+        android:layout_height="36dp"
+        android:contentDescription="Clock Icon"
+        android:paddingStart="5dp"
+        android:paddingEnd="8dp"
+        android:src="@drawable/difficulty"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t5" />
+
+    <ImageView
+        android:id="@+id/i4"
+        android:layout_width="30dp"
+        android:layout_height="36dp"
+        android:contentDescription="Clock Icon"
+        android:paddingStart="5dp"
+        android:paddingEnd="8dp"
+        android:src="@drawable/age"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t6" />
+
+    <ImageView
+        android:id="@+id/i5"
+        android:layout_width="30dp"
+        android:layout_height="36dp"
+        android:contentDescription="Clock Icon"
+        android:paddingStart="5dp"
+        android:paddingEnd="8dp"
+        android:src="@drawable/location"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t7" />
+
+    <ImageView
+        android:id="@+id/i6"
+        android:layout_width="30dp"
+        android:layout_height="36dp"
+        android:contentDescription="Clock Icon"
+        android:paddingStart="5dp"
+        android:paddingEnd="8dp"
+        android:src="@drawable/rate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/t8" />
+
+    <!-- Description -->
+
+    <TextView
+        android:id="@+id/t5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="      Booking in advance: 12 hours"
+        android:textSize="14sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/t6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="      Difficulty: Easy"
+        android:textSize="14sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/t7"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="      Minimum Age: 10"
+        android:textSize="14sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/t8"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="      Location: Ivalo"
+        android:textSize="14sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/t9"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="      Rates: 10,000 per person"
+        android:textSize="14sp"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/t8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Book Now Button -->
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="200dp"
+        android:layout_height="69dp"
+        android:text="Book Now"
+        android:background="@drawable/gradient"
+        app:backgroundTint="@null"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

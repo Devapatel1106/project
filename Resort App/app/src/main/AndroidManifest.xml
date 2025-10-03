@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Project"
+        tools:targetApi="31">
+        <activity
+            android:name="com.example.project.payment"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.paytm"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.googlepay"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.Booking3"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.Booking2"
+            android:exported="true"/>
+        <activity android:name="com.example.project.MenuActivity"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.ReindeerFarmVisit"
+            android:exported="true">
+
+        </activity>
+        <activity android:name="com.example.project.Booking"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.HuskyRiding"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name="com.example.project.SnowmobileSafari"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name="com.example.project.Aurora"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name="com.example.project.MotionActivity4"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name="com.example.project.MotionActivity3"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name="com.example.project.MotionActivity1"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name="com.example.project.MotionActivity2"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name="com.example.project.Home"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.LoginActivity"
+            android:exported="true"/>
+        <activity
+            android:name="com.example.project.RegisterActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.project.MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
